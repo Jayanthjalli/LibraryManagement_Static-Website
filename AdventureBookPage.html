@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Adventure Books</title>
+
+<link rel="stylesheet" href="NavBar.css">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<style>
+
+/* =====================================================
+   RESPONSIVE FIX
+   Prevents page from moving left and right
+===================================================== */
+
+html,
+body{
+    width:100%;
+    max-width:100%;
+    overflow-x:hidden !important;
+}
+
+body{
+    background-color:#f8f9fa;
+}
+
+.container{
+    max-width:100%;
+}
+
+.row{
+    max-width:100%;
+    margin-left:0;
+    margin-right:0;
+}
+
+.book-card{
+    max-width:100%;
+    min-width:0;
+}
+
+.book-img{
+    max-width:100%;
+    display:block;
+}
+
+.modal-dialog,
+.modal-content{
+    max-width:100%;
+}
+
+
+/* =====================================================
+   MOBILE RESPONSIVE FIX
+===================================================== */
+
+@media (max-width:767px){
+
+    .container{
+        width:100%;
+        max-width:100%;
+        padding-left:15px;
+        padding-right:15px;
+    }
+
+    .book-card{
+        width:100%;
+    }
+
+    .btn{
+        max-width:100%;
+        white-space:normal;
+    }
+
+}
+
+
+@media (max-width:575px){
+
+    .container{
+        padding-left:10px;
+        padding-right:10px;
+    }
+
+}
+
+
+/* =====================================================
+   ORIGINAL CSS
+===================================================== */
+
+.book-card{
+    transition:transform 0.3s;
+}
+
+
+.book-card:hover{
+    transform:scale(1.03);
+}
+
+
+.book-img{
+    height:250px;
+    object-fit:cover;
+}
+
+
+.buy-btn{
+    margin-right:8px;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<nav class="navbar navbar-expand-lg">
+
+<div class="container-fluid">
+
+
+    <!-- Logo -->
+
+    <a class="navbar-brand" href="#">
+
+        <img src="./Librarypics/library.png"
+             alt="Library">
+
+        <span>ONLINE WEBSITE</span>
+
+    </a>
+
+
+    <!-- Mobile Button -->
+
+    <button class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navMenu">
+
+        <span class="navbar-toggler-icon"></span>
+
+    </button>
+
+
+    <div class="collapse navbar-collapse" id="navMenu">
+
+
+        <!-- Navigation -->
+
+        <ul class="navbar-nav mx-auto">
+
+            <li>
+                <a href="Home.html" class="nav-link">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="About.html" class="nav-link">
+                    About
+                </a>
+            </li>
+
+            <li>
+                <a href="Books.html" class="nav-link">
+                    Books
+                </a>
+            </li>
+
+            <li>
+                <a href="./CategoriesPage.html" class="nav-link">
+                    Categories
+                </a>
+            </li>
+
+            <li>
+                <a href="./LibraryRules.html" class="nav-link">
+                    Library Rules
+                </a>
+            </li>
+
+            <li>
+                <a href="./Gallery.html" class="nav-link">
+                    Gallery
+                </a>
+            </li>
+
+            <li>
+                <a href="./Help.html" class="nav-link">
+                    Help
+                </a>
+            </li>
+
+            <li>
+                <a href="./Contact_Us.html" class="nav-link">
+                    Contact Us
+                </a>
+            </li>
+
+        </ul>
+
+
+        <!-- Login / Register -->
+
+        <div class="login-buttons">
+
+            <a href="CategoriesPage.html"
+               class="btn-login">
+                Back
+            </a>
+
+            <a href="Home.html"
+               class="btn-register">
+                Log-Out
+            </a>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</nav>
+
+</header>
+
+
+
+<div class="container py-5">
+
+
+<h1 class="text-center text-primary mb-4">
+    Adventure Books
+</h1>
+
+
+<p class="text-center text-muted mb-5">
+    Explore thrilling adventure books with description previews.
+</p>
+
+
+
+<div class="row">
+
+
+<!-- =====================================================
+     BOOK 1
+===================================================== -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+
+<img src="./Librarypics/lost_word.jpg"
+     class="card-img-top book-img">
+
+
+<div class="card-body">
+
+
+<h5 class="card-title">
+    The Lost World
+</h5>
+
+
+<h6 class="text-muted">
+    Arthur Conan Doyle
+</h6>
+
+
+<p>
+    A daring expedition to a prehistoric plateau in South America.
+</p>
+
+
+<button class="btn btn-info btn-sm"
+        data-bs-toggle="modal"
+        data-bs-target="#lostWorld">
+
+    View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+   class="btn btn-warning btn-sm buy-btn">
+    Buy Amazon
+</a>
+
+
+<a href="https://www.flipkart.com"
+   class="btn btn-primary btn-sm">
+    Buy Flipkart
+</a>
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- =====================================================
+     BOOK 2
+===================================================== -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+
+<img src="./Librarypics/Robert Louis Stevenson.jpg"
+     class="card-img-top book-img">
+
+
+<div class="card-body">
+
+
+<h5>
+    Treasure Island
+</h5>
+
+
+<h6 class="text-muted">
+    Robert Louis Stevenson
+</h6>
+
+
+<p>
+    A young boy discovers a treasure map and starts a pirate adventure.
+</p>
+
+
+<button class="btn btn-info btn-sm"
+        data-bs-toggle="modal"
+        data-bs-target="#treasure">
+
+    View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+   class="btn btn-warning btn-sm">
+    Buy Amazon
+</a>
+
+
+<a href="https://www.flipkart.com"
+   class="btn btn-primary btn-sm">
+    Buy Flipkart
+</a>
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- =====================================================
+     BOOK 3
+===================================================== -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+
+<img src="./Librarypics/Jack London.jpg"
+     class="card-img-top book-img">
+
+
+<div class="card-body">
+
+
+<h5>
+    The Call of the Wild
+</h5>
+
+
+<h6 class="text-muted">
+    Jack London
+</h6>
+
+
+<p>
+    Buck faces the harsh Yukon wilderness and learns survival.
+</p>
+
+
+<button class="btn btn-info btn-sm"
+        data-bs-toggle="modal"
+        data-bs-target="#wild">
+
+    View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+   class="btn btn-warning btn-sm">
+    Buy Amazon
+</a>
+
+
+<a href="https://www.flipkart.com"
+   class="btn btn-primary btn-sm">
+    Buy Flipkart
+</a>
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- =====================================================
+     BOOK 4
+===================================================== -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+
+<img src="./Librarypics/Mark Twain.jpg"
+     class="card-img-top book-img">
+
+
+<div class="card-body">
+
+
+<h5>
+    The Adventures of Tommy sawyer
+</h5>
+
+
+<h6 class="text-muted">
+    Mark Twain
+</h6>
+
+
+<p>
+    Tommy sawyer travels down the Mississippi River with Jim.
+</p>
+
+
+<button class="btn btn-info btn-sm"
+        data-bs-toggle="modal"
+        data-bs-target="#huck">
+
+    View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+   class="btn btn-warning btn-sm">
+    Buy Amazon
+</a>
+
+
+<a href="https://www.flipkart.com"
+   class="btn btn-primary btn-sm">
+    Buy Flipkart
+</a>
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- =====================================================
+     BOOK 5
+===================================================== -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+
+<img src="./Librarypics/J.R.R. Tolkien.jpg"
+     class="card-img-top book-img">
+
+
+<div class="card-body">
+
+
+<h5>
+    The Hobbit
+</h5>
+
+
+<h6 class="text-muted">
+    J.R.R. Tolkien
+</h6>
+
+
+<p>
+    Bilbo begins a dangerous journey through Middle Earth.
+</p>
+
+
+<button class="btn btn-info btn-sm"
+        data-bs-toggle="modal"
+        data-bs-target="#hobbit">
+
+    View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+   class="btn btn-warning btn-sm">
+    Buy Amazon
+</a>
+
+
+<a href="https://www.flipkart.com"
+   class="btn btn-primary btn-sm">
+    Buy Flipkart
+</a>
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- =====================================================
+     BOOK 6
+===================================================== -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+
+<img src="./Librarypics/The Three Musketeers.jpg"
+     class="card-img-top book-img">
+
+
+<div class="card-body">
+
+
+<h5>
+    The Three Musketeers
+</h5>
+
+
+<h6 class="text-muted">
+    Alexandre Dumas
+</h6>
+
+
+<p>
+    Three warriors join a young swordsman in France.
+</p>
+
+
+<button class="btn btn-info btn-sm"
+        data-bs-toggle="modal"
+        data-bs-target="#musketeers">
+
+    View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+   class="btn btn-warning btn-sm">
+    Buy Amazon
+</a>
+
+
+<a href="https://www.flipkart.com"
+   class="btn btn-primary btn-sm">
+    Buy Flipkart
+</a>
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+
+<!-- =====================================================
+     MODALS
+===================================================== -->
+
+
+<!-- Lost World Modal -->
+
+<div class="modal fade" id="lostWorld">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+
+<div class="modal-header bg-primary text-white">
+
+<h5 class="modal-title">
+    The Lost World - Arthur Conan Doyle
+</h5>
+
+<button class="btn-close"
+        data-bs-dismiss="modal">
+</button>
+
+</div>
+
+
+<div class="modal-body">
+
+
+<h6>
+    Author: Arthur Conan Doyle
+</h6>
+
+
+<p>
+    Professor Challenger leads a scientific expedition into the unexplored
+    regions of South America. The explorers discover a hidden plateau where
+    prehistoric creatures and dinosaurs still exist.
+</p>
+
+
+<strong>
+    Content Preview:
+</strong>
+
+<p>
+    A thrilling journey filled with exploration, survival, danger,
+    and discoveries from a forgotten world.
+</p>
+
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary"
+        data-bs-dismiss="modal">
+    Close
+</button>
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- Treasure Island Modal -->
+
+<div class="modal fade" id="treasure">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+
+<div class="modal-header bg-success text-white">
+
+<h5 class="modal-title">
+    Treasure Island - Robert Louis Stevenson
+</h5>
+
+
+<button class="btn-close"
+        data-bs-dismiss="modal">
+</button>
+
+</div>
+
+
+<div class="modal-body">
+
+
+<h6>
+    Author: Robert Louis Stevenson
+</h6>
+
+
+<p>
+    Jim Hawkins discovers a mysterious treasure map and joins a dangerous
+    sea voyage. Along the way he encounters pirates, betrayal, and hidden
+    treasures.
+</p>
+
+
+<strong>
+    Content Preview:
+</strong>
+
+
+<p>
+    A classic pirate adventure about courage, friendship, mystery,
+    and the search for buried gold.
+</p>
+
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary"
+        data-bs-dismiss="modal">
+    Close
+</button>
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- Call of the Wild Modal -->
+
+<div class="modal fade" id="wild">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+
+<div class="modal-header bg-dark text-white">
+
+<h5 class="modal-title">
+    The Call of the Wild - Jack London
+</h5>
+
+
+<button class="btn-close"
+        data-bs-dismiss="modal">
+</button>
+
+</div>
+
+
+<div class="modal-body">
+
+
+<h6>
+    Author: Jack London
+</h6>
+
+
+<p>
+    Buck, a domesticated dog, is taken from his comfortable life and forced
+    to survive in the freezing Yukon wilderness.
+</p>
+
+
+<strong>
+    Content Preview:
+</strong>
+
+
+<p>
+    A powerful story about survival, nature, instincts, and discovering
+    inner strength.
+</p>
+
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary"
+        data-bs-dismiss="modal">
+    Close
+</button>
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- Huckleberry Finn Modal -->
+
+<div class="modal fade" id="huck">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+
+<div class="modal-header bg-warning">
+
+<h5 class="modal-title">
+    The Adventures of Huckleberry Finn
+</h5>
+
+
+<button class="btn-close"
+        data-bs-dismiss="modal">
+</button>
+
+
+</div>
+
+
+<div class="modal-body">
+
+
+<h6>
+    Author: Mark Twain
+</h6>
+
+
+<p>
+    Huck Finn and Jim travel down the Mississippi River on a raft while
+    facing challenges, adventures, and important life lessons.
+</p>
+
+
+<strong>
+    Content Preview:
+</strong>
+
+
+<p>
+    A story about friendship, freedom, morality, and the journey of
+    self-discovery.
+</p>
+
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary"
+        data-bs-dismiss="modal">
+    Close
+</button>
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- Hobbit Modal -->
+
+<div class="modal fade" id="hobbit">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+
+<div class="modal-header bg-danger text-white">
+
+
+<h5 class="modal-title">
+    The Hobbit - J.R.R. Tolkien
+</h5>
+
+
+<button class="btn-close"
+        data-bs-dismiss="modal">
+</button>
+
+
+</div>
+
+
+<div class="modal-body">
+
+
+<h6>
+    Author: J.R.R. Tolkien
+</h6>
+
+
+<p>
+    Bilbo Baggins leaves his peaceful home and joins a group of dwarves
+    to reclaim their lost kingdom from the dragon Smaug.
+</p>
+
+
+<strong>
+    Content Preview:
+</strong>
+
+
+<p>
+    A magical fantasy adventure filled with dragons, elves, trolls,
+    treasures, and unexpected heroes.
+</p>
+
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary"
+        data-bs-dismiss="modal">
+    Close
+</button>
+
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- Three Musketeers Modal -->
+
+<div class="modal fade" id="musketeers">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+
+<div class="modal-header bg-info text-white">
+
+
+<h5 class="modal-title">
+    The Three Musketeers - Alexandre Dumas
+</h5>
+
+
+<button class="btn-close"
+        data-bs-dismiss="modal">
+</button>
+
+
+</div>
+
+
+<div class="modal-body">
+
+
+<h6>
+    Author: Alexandre Dumas
+</h6>
+
+
+<p>
+    Young d'Artagnan joins Athos, Porthos, and Aramis as they serve the
+    King of France while fighting against political conspiracies.
+</p>
+
+
+<strong>
+    Content Preview:
+</strong>
+
+
+<p>
+    An exciting tale of sword fights, loyalty, friendship, and heroic
+    adventures in France.
+</p>
+
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary"
+        data-bs-dismiss="modal">
+    Close
+</button>
+
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- Bootstrap JavaScript -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+</body>
+
+</html>

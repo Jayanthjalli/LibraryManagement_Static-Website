@@ -1,0 +1,1297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Library Membership Registration</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Navbar CSS -->
+    <link rel="stylesheet" href="NavBar.css">
+
+    <style>
+
+        /* ==========================================
+           GLOBAL RESPONSIVE FIX
+        ========================================== */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100%;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        body {
+            background: #9c7b57;
+            font-family: Arial, sans-serif;
+        }
+
+
+        /* ==========================================
+           NAVBAR
+        ========================================== */
+
+        .navbar {
+            width: 100%;
+            max-width: 100%;
+            background: rgba(0, 0, 0, 0.9);
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: white !important;
+            font-weight: bold;
+        }
+
+        .navbar-brand img {
+            width: 75px;
+            height: 55px;
+            object-fit: contain;
+        }
+
+        .navbar-brand span {
+            font-size: 13px;
+            white-space: nowrap;
+        }
+
+        .nav-link {
+            color: gold !important;
+            font-weight: bold;
+            margin: 0 7px;
+        }
+
+        .nav-link:hover {
+            color: white !important;
+        }
+
+
+        /* ==========================================
+           LOGIN / REGISTER
+        ========================================== */
+
+        .login-buttons {
+            display: flex;
+            gap: 8px;
+            margin-left: auto;
+        }
+
+        .login-buttons a {
+            text-decoration: none;
+            padding: 7px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn-login {
+            color: gold;
+            border: 1px solid gold;
+        }
+
+        .btn-login:hover {
+            background: white;
+            color: black;
+        }
+
+        .btn-register {
+            color: #111;
+            background: gold;
+            border: 1px solid gold;
+        }
+
+        .btn-register:hover {
+            background: transparent;
+            color: gold;
+        }
+
+
+        /* ==========================================
+           NOTEBOOK
+        ========================================== */
+
+        .notebook {
+            width: min(900px, calc(100% - 30px));
+
+            margin: 30px auto;
+
+            background: #7b4f29;
+
+            border-radius: 12px;
+
+            padding: 20px;
+
+            position: relative;
+
+            box-shadow: 0 10px 25px rgba(0,0,0,.5);
+        }
+
+
+        /* ==========================================
+           PAPER
+        ========================================== */
+
+        .paper {
+            width: 100%;
+
+            background: white;
+
+            margin-left: 30px;
+
+            padding: 25px;
+
+            border-radius: 3px;
+
+            box-shadow: 0 0 10px rgba(0,0,0,.2);
+        }
+
+
+        /* ==========================================
+           SPIRAL
+        ========================================== */
+
+        .spiral {
+            position: absolute;
+
+            left: -18px;
+            top: 20px;
+
+            z-index: 2;
+        }
+
+        .spiral span {
+            display: block;
+
+            width: 22px;
+            height: 8px;
+
+            border: 3px solid #333;
+            border-right: none;
+
+            border-radius: 10px 0 0 10px;
+
+            margin: 28px 0;
+        }
+
+
+        /* ==========================================
+           FORM
+        ========================================== */
+
+        form {
+            width: 100%;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        .required::after {
+            content: " *";
+            color: red;
+        }
+
+
+        /* ==========================================
+           NAME
+        ========================================== */
+
+        .name {
+            width: 100%;
+
+            display: flex;
+
+            gap: 20px;
+
+            margin-top: 5px;
+        }
+
+        .name1,
+        .name2 {
+            flex: 1;
+        }
+
+        .name1 input,
+        .name2 input {
+            width: 100%;
+
+            padding: 9px;
+
+            border: 1px solid #999;
+
+            border-radius: 8px;
+
+            outline: none;
+        }
+
+        .name1 input:focus,
+        .name2 input:focus {
+            border-color: #9c7b57;
+        }
+
+        .name p,
+        .city p,
+        .State_Region p,
+        .zipcode p,
+        .country p,
+        .AddresS p,
+        .Address1 p {
+            margin: 3px 0 10px;
+
+            color: #666;
+
+            font-size: 13px;
+        }
+
+
+        /* ==========================================
+           DATE
+        ========================================== */
+
+        .date {
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            width: 100%;
+        }
+
+        .date input {
+            width: 250px;
+            max-width: 100%;
+
+            padding: 9px;
+
+            border: 1px solid #999;
+
+            border-radius: 8px;
+        }
+
+        .date img {
+            width: 35px;
+            height: 35px;
+        }
+
+
+        /* ==========================================
+           ADDRESS
+        ========================================== */
+
+        .Address {
+            width: 100%;
+
+            padding: 9px;
+
+            border: 1px solid #999;
+
+            border-radius: 8px;
+
+            outline: none;
+        }
+
+        .AddresS,
+        .Address1 {
+            width: 100%;
+        }
+
+
+        /* ==========================================
+           CITY / STATE
+        ========================================== */
+
+        .CITY,
+        .CITY1 {
+            width: 100%;
+
+            display: flex;
+
+            gap: 20px;
+        }
+
+        .city,
+        .State_Region,
+        .zipcode,
+        .country {
+            flex: 1;
+        }
+
+        .city input,
+        .State_Region input,
+        .zipcode input,
+        .country select {
+            width: 100%;
+
+            padding: 9px;
+
+            border: 1px solid #999;
+
+            border-radius: 8px;
+
+            background: white;
+        }
+
+
+        /* ==========================================
+           EMAIL / PHONE
+        ========================================== */
+
+        .emailId,
+        .phone {
+            width: 100%;
+        }
+
+        .emailId input,
+        .phone input {
+            width: 100%;
+
+            padding: 9px;
+
+            border: 1px solid #999;
+
+            border-radius: 8px;
+        }
+
+        .emailId {
+            margin-bottom: 15px;
+        }
+
+
+        /* ==========================================
+           QUESTIONS
+        ========================================== */
+
+        .qua {
+            margin-top: 25px;
+
+            display: block;
+        }
+
+        .quat {
+            margin-top: 25px;
+        }
+
+        .question,
+        .question1 {
+            margin-top: 10px;
+        }
+
+        .question input,
+        .question1 input {
+            margin-right: 7px;
+        }
+
+
+        /* ==========================================
+           REGISTER BUTTON
+        ========================================== */
+
+        .register {
+            display: flex;
+
+            justify-content: center;
+
+            margin-top: 25px;
+        }
+
+        .bt {
+            padding: 11px 25px;
+
+            background: crimson;
+
+            color: antiquewhite;
+
+            font-size: 18px;
+
+            font-weight: bold;
+
+            border-radius: 5px;
+
+            border: none;
+
+            cursor: pointer;
+
+            transition: .3s;
+        }
+
+        .bt:hover {
+            background: #a9002d;
+
+            transform: translateY(-2px);
+        }
+
+
+        /* ==========================================
+           TABLET
+        ========================================== */
+
+        @media (max-width: 991px) {
+
+            .navbar-collapse {
+                padding: 10px;
+            }
+
+            .navbar-nav {
+                text-align: center;
+            }
+
+            .login-buttons {
+                justify-content: center;
+
+                margin-top: 10px;
+            }
+
+            .notebook {
+                width: calc(100% - 30px);
+
+                padding: 15px;
+            }
+
+            .paper {
+                margin-left: 20px;
+
+                padding: 20px;
+            }
+
+        }
+
+
+        /* ==========================================
+           MOBILE
+        ========================================== */
+
+        @media (max-width: 768px) {
+
+            body {
+                padding: 0;
+            }
+
+
+            /* NAVBAR */
+
+            .navbar-brand img {
+                width: 60px;
+                height: 45px;
+            }
+
+            .navbar-brand span {
+                font-size: 11px;
+            }
+
+            .nav-link {
+                text-align: center;
+                margin: 3px 0;
+            }
+
+            .login-buttons {
+                width: 100%;
+
+                justify-content: center;
+
+                margin-top: 10px;
+            }
+
+            .login-buttons a {
+                flex: 1;
+
+                text-align: center;
+
+                max-width: 140px;
+            }
+
+
+            /* NOTEBOOK */
+
+            .notebook {
+                width: calc(100% - 20px);
+
+                margin: 20px auto;
+
+                padding: 10px;
+
+                border-radius: 8px;
+            }
+
+
+            /* PAPER */
+
+            .paper {
+                margin-left: 8px;
+
+                padding: 18px;
+            }
+
+
+            /* FORM ROWS */
+
+            .name,
+            .CITY,
+            .CITY1 {
+                flex-direction: column;
+
+                gap: 0;
+            }
+
+            .name1,
+            .name2,
+            .city,
+            .State_Region,
+            .zipcode,
+            .country {
+                width: 100%;
+
+                margin: 0;
+            }
+
+
+            /* INPUTS */
+
+            .name1 input,
+            .name2 input,
+            .date input,
+            .city input,
+            .State_Region input,
+            .zipcode input,
+            .country select,
+            .emailId input,
+            .phone input,
+            .Address {
+                width: 100%;
+
+                max-width: 100%;
+            }
+
+
+            /* DATE */
+
+            .date {
+                width: 100%;
+            }
+
+            .date input {
+                flex: 1;
+            }
+
+
+            /* BUTTON */
+
+            .bt {
+                width: 100%;
+
+                max-width: 300px;
+            }
+
+        }
+
+
+        /* ==========================================
+           SMALL MOBILE
+        ========================================== */
+
+        @media (max-width: 480px) {
+
+            .navbar {
+                padding: 5px 8px;
+            }
+
+            .navbar-brand img {
+                width: 55px;
+                height: 42px;
+            }
+
+            .navbar-brand span {
+                font-size: 10px;
+            }
+
+
+            .notebook {
+                width: calc(100% - 10px);
+
+                margin: 10px auto;
+
+                padding: 7px;
+            }
+
+            .paper {
+                margin-left: 5px;
+
+                padding: 14px;
+            }
+
+
+            h1 {
+                font-size: 24px;
+
+                line-height: 1.3;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            p {
+                font-size: 14px;
+            }
+
+
+            .spiral {
+                display: none;
+            }
+
+
+            .date {
+                align-items: stretch;
+
+                flex-direction: column;
+            }
+
+            .date img {
+                display: none;
+            }
+
+
+            .bt {
+                width: 100%;
+
+                font-size: 16px;
+
+                padding: 12px;
+            }
+
+
+            .question,
+            .question1 {
+                font-size: 14px;
+
+                line-height: 1.8;
+            }
+
+        }
+
+
+        /* ==========================================
+           VERY SMALL MOBILE
+        ========================================== */
+
+        @media (max-width: 360px) {
+
+            .paper {
+                padding: 10px;
+            }
+
+            h1 {
+                font-size: 21px;
+            }
+
+            p {
+                font-size: 13px;
+            }
+
+            .notebook {
+                padding: 5px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- ==========================================
+     NAVBAR
+========================================== -->
+
+<header>
+
+    <nav class="navbar navbar-expand-lg">
+
+        <div class="container-fluid">
+
+
+            <!-- LOGO -->
+
+            <a class="navbar-brand" href="Home.html">
+
+                <img
+                    src="./Librarypics/library.png"
+                    alt="Library">
+
+                <span>
+                    ONLINE WEBSITE
+                </span>
+
+            </a>
+
+
+            <!-- MOBILE MENU -->
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navMenu"
+                aria-controls="navMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <!-- MENU -->
+
+            <div
+                class="collapse navbar-collapse"
+                id="navMenu">
+
+
+                <ul class="navbar-nav mx-auto">
+
+                </ul>
+
+
+                <!-- LOGIN -->
+
+                <div class="login-buttons">
+
+                    <a
+                        href="login.html"
+                        class="btn-login">
+                        Login
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+
+<!-- ==========================================
+     REGISTRATION
+========================================== -->
+
+<div class="notebook">
+
+
+    <!-- SPIRAL -->
+
+    <div class="spiral">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+
+    <!-- PAPER -->
+
+    <div class="paper">
+
+
+        <header>
+
+            <h1>
+                Library Membership Registration
+            </h1>
+
+            <p>
+                Register for a free membership and read on
+            </p>
+
+        </header>
+
+
+        <main>
+
+            <hr>
+
+
+            <form id="registrationForm">
+
+
+                <!-- NAME -->
+
+                <label class="required">
+                    Name
+                </label>
+
+                <div class="name">
+
+                    <div class="name1">
+
+                        <input
+                            type="text"
+                            id="firstName"
+                            required>
+
+                        <p>
+                            First
+                        </p>
+
+                    </div>
+
+
+                    <div class="name2">
+
+                        <input
+                            type="text"
+                            id="lastName"
+                            required>
+
+                        <p>
+                            Last
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- DOB -->
+
+                <div class="db">
+
+                    <label class="required">
+                        DOB
+                    </label>
+
+                    <div class="date">
+
+                        <input
+                            type="text"
+                            id="date"
+                            placeholder="dd-MMM-yyyy"
+                            required>
+
+                        <img
+                            src="./Librarypics/birthday.png"
+                            alt="Date of birth">
+
+                    </div>
+
+                    <p>
+                        dd-MMM-yyyy
+                    </p>
+
+                </div>
+
+
+
+                <!-- ADDRESS -->
+
+                <label>
+                    Address
+                </label>
+
+
+                <div class="AddresS">
+
+                    <input
+                        type="text"
+                        class="Address"
+                        placeholder="Street Address">
+
+                    <p>
+                        Street Address
+                    </p>
+
+                </div>
+
+
+                <div class="Address1">
+
+                    <input
+                        type="text"
+                        class="Address"
+                        placeholder="Address Line 2">
+
+                    <p>
+                        Address Line 2
+                    </p>
+
+                </div>
+
+
+
+                <!-- CITY -->
+
+                <div class="CITY">
+
+
+                    <div class="city">
+
+                        <input
+                            type="text"
+                            id="city_name"
+                            placeholder="City">
+
+                        <p>
+                            City
+                        </p>
+
+                    </div>
+
+
+                    <div class="State_Region">
+
+                        <input
+                            type="text"
+                            id="region"
+                            placeholder="State / Region / Province">
+
+                        <p>
+                            State / Region / Province
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ZIP / COUNTRY -->
+
+                <div class="CITY1">
+
+
+                    <div class="zipcode">
+
+                        <input
+                            type="text"
+                            id="zip_code"
+                            placeholder="Postal / Zip Code">
+
+                        <p>
+                            Postal / Zip Code
+                        </p>
+
+                    </div>
+
+
+                    <div class="country">
+
+                        <select
+                            id="country"
+                            class="countRy">
+
+                            <option value="">
+                                Select Country
+                            </option>
+
+                            <option value="india">
+                                India
+                            </option>
+
+                            <option value="australia">
+                                Australia
+                            </option>
+
+                        </select>
+
+                        <p>
+                            Country
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- EMAIL -->
+
+                <label class="required">
+                    Email
+                </label>
+
+                <div class="emailId">
+
+                    <input
+                        type="email"
+                        id="email"
+                        required>
+
+                </div>
+
+
+
+                <!-- PHONE -->
+
+                <label class="required">
+                    Phone
+                </label>
+
+                <div class="phone">
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        required>
+
+                </div>
+
+
+
+                <!-- LIBRARY USE -->
+
+                <label class="qua required">
+
+                    What would you use the library for?
+
+                </label>
+
+
+                <div class="question">
+
+                    <input
+                        type="checkbox"
+                        name="library_use"
+                        value="Reference">
+
+                    <span>
+                        Reference
+                    </span>
+
+                </div>
+
+
+                <div class="question">
+
+                    <input
+                        type="checkbox"
+                        name="library_use"
+                        value="In-house reading">
+
+                    <span>
+                        In-house reading
+                    </span>
+
+                </div>
+
+
+                <div class="question">
+
+                    <input
+                        type="checkbox"
+                        name="library_use"
+                        value="Borrowing">
+
+                    <span>
+                        Borrowing
+                    </span>
+
+                </div>
+
+
+
+                <!-- SECTIONS -->
+
+                <div class="quat">
+
+                    <label class="required">
+
+                        Which sections of the library
+                        would you like access to?
+
+                    </label>
+
+                </div>
+
+
+                <div class="question1">
+
+                    <input
+                        type="checkbox"
+                        name="section"
+                        value="All">
+
+                    <span>
+                        All
+                    </span>
+
+                </div>
+
+
+                <div class="question1">
+
+                    <input
+                        type="checkbox"
+                        name="section"
+                        value="Magazines">
+
+                    <span>
+                        Magazines
+                    </span>
+
+                </div>
+
+
+                <div class="question1">
+
+                    <input
+                        type="checkbox"
+                        name="section"
+                        value="Fiction">
+
+                    <span>
+                        Fiction
+                    </span>
+
+                </div>
+
+
+                <div class="question1">
+
+                    <input
+                        type="checkbox"
+                        name="section"
+                        value="Non-Fiction">
+
+                    <span>
+                        Non-Fiction
+                    </span>
+
+                </div>
+
+
+                <div class="question1">
+
+                    <input
+                        type="checkbox"
+                        name="section"
+                        value="Electronic">
+
+                    <span>
+                        Electronic
+                    </span>
+
+                </div>
+
+
+                <div class="question1">
+
+                    <input
+                        type="checkbox"
+                        name="section"
+                        value="Research & Reference">
+
+                    <span>
+                        Research & Reference
+                    </span>
+
+                </div>
+
+
+
+                <!-- REGISTER -->
+
+                <div class="register">
+
+                    <button
+                        type="submit"
+                        class="bt">
+
+                      <a href="login.html">Register</a>
+
+                    </button>
+
+                </div>
+
+
+            </form>
+
+        </main>
+
+    </div>
+
+</div>
+
+
+
+<!-- ==========================================
+     FORM VALIDATION + REDIRECT
+========================================== -->
+
+<script>
+
+    document
+        .getElementById("registrationForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            if (this.checkValidity()) {
+
+                window.location.href = "login.html";
+
+            } else {
+
+                this.reportValidity();
+
+            }
+
+        });
+
+</script>
+
+
+
+<!-- ==========================================
+     BOOTSTRAP JS
+========================================== -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+</body>
+
+</html>

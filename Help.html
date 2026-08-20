@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <link rel="stylesheet" href="NavBar.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+
+        /* ==========================
+           GENERAL FIX
+        ========================== */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100%;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f7fbff, #eef5ff, #ffffff);
+        }
+
+
+        /* ==========================
+           QUESTIONS
+        ========================== */
+
+        details {
+            border: 1px solid #e7e3e3;
+            border-radius: 5px;
+            padding: 10px;
+            width: 75%;
+            max-width: 100%;
+            background-color: azure;
+            margin-bottom: 10px;
+        }
+
+        summary {
+            list-style: none;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            position: relative;
+            padding-left: 30px;
+            max-width: 100%;
+            overflow-wrap: break-word;
+            word-break: break-word;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        /* Show + by default */
+
+        summary::before {
+            content: "+";
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 22px;
+        }
+
+        /* Change to - when open */
+
+        details[open] summary::before {
+            content: "−";
+        }
+
+        details p {
+            margin-top: 10px;
+            color: rgb(52, 48, 48);
+            overflow-wrap: break-word;
+            word-break: break-word;
+        }
+
+
+        /* ==========================
+           START SECTION
+        ========================== */
+
+        .start {
+            margin-top: 50px;
+            margin-left: 30%;
+            width: 600px;
+            max-width: 100%;
+            text-align: center;
+        }
+
+        .start h1 {
+            font-size: 60px;
+            font-weight: bolder;
+        }
+
+        .start p {
+            margin-top: 0px;
+            font-size: 20px;
+            width: 400px;
+            max-width: 100%;
+            text-align: center;
+            margin-left: 15%;
+        }
+
+
+        /* ==========================
+           QUESTIONS SECTION
+        ========================== */
+
+        .Questions {
+            margin-left: 18%;
+            max-width: 100%;
+        }
+
+
+        /* ==========================
+           END SECTION
+        ========================== */
+
+        .end {
+            margin-top: 70px;
+            text-align: center;
+            max-width: 100%;
+            overflow: hidden;
+        }
+
+        .end h3 {
+            margin-top: 10px;
+            font-size: 40px;
+        }
+
+        .end p {
+            font-size: 15px;
+            font-weight: 600;
+            color: rgb(113, 117, 120);
+            overflow-wrap: break-word;
+        }
+
+
+        /* ==========================
+           EMAIL SECTION
+        ========================== */
+
+        .ds {
+            display: flex;
+            margin-bottom: 10px;
+            align-items: center;
+        }
+
+        .ds1 {
+            display: flex;
+            justify-content: center;
+            max-width: 100%;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            margin-right: 30px;
+            font-weight: 300;
+            font-size: large;
+            color: rgb(100, 98, 98);
+            overflow-wrap: break-word;
+            word-break: break-word;
+        }
+
+        .ds span {
+            font-weight: 300;
+            margin-right: 2px;
+            color: rgb(33, 32, 32);
+        }
+
+
+        /* ==========================
+           HEADING GRADIENT
+        ========================== */
+
+        .start h1 span {
+            background: linear-gradient(90deg, #4facfe, #00f2fe, #6a11cb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+
+        /* ==========================
+           TABLET
+           768px and below
+        ========================== */
+
+        @media (max-width: 768px) {
+
+            .start {
+                width: 90%;
+                max-width: 90%;
+                margin-left: 5%;
+                margin-right: 5%;
+            }
+
+            .start h1 {
+                font-size: 45px;
+            }
+
+            .start p {
+                width: 100%;
+                max-width: 100%;
+                margin-left: 0;
+                font-size: 18px;
+            }
+
+            .Questions {
+                width: 100%;
+                max-width: 100%;
+                margin-left: 8%;
+            }
+
+            details {
+                width: 90%;
+                max-width: 90%;
+            }
+
+            .end h3 {
+                font-size: 32px;
+            }
+
+            .ds1 {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .btn {
+                margin-right: 0;
+            }
+
+        }
+
+
+        /* ==========================
+           MOBILE
+           480px and below
+        ========================== */
+
+        @media (max-width: 480px) {
+
+            .start {
+                width: 95%;
+                max-width: 95%;
+                margin-left: 2.5%;
+                margin-right: 2.5%;
+                margin-top: 30px;
+            }
+
+            .start h1 {
+                font-size: 32px;
+            }
+
+            .start p {
+                width: 100%;
+                max-width: 100%;
+                margin-left: 0;
+                font-size: 16px;
+            }
+
+            .Questions {
+                width: 100%;
+                max-width: 100%;
+                margin-left: 2%;
+                margin-right: 2%;
+            }
+
+            details {
+                width: 95%;
+                max-width: 95%;
+                padding: 8px;
+            }
+
+            summary {
+                font-size: 16px;
+                padding-left: 25px;
+                max-width: 100%;
+            }
+
+            summary::before {
+                font-size: 20px;
+            }
+
+            details p {
+                font-size: 14px;
+            }
+
+            .end {
+                margin-top: 50px;
+                padding: 0 15px;
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .end h3 {
+                font-size: 26px;
+            }
+
+            .end p {
+                font-size: 14px;
+            }
+
+            .ds1 {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .ds {
+                justify-content: center;
+            }
+
+            .btn {
+                margin-right: 0;
+                font-size: 16px;
+                word-break: break-word;
+                overflow-wrap: break-word;
+                max-width: 100%;
+            }
+
+        }
+
+
+        /* ==========================
+           EXTRA SMALL MOBILE
+           360px and below
+        ========================== */
+
+        @media (max-width: 360px) {
+
+            .start {
+                width: 94%;
+                max-width: 94%;
+                margin-left: 3%;
+                margin-right: 3%;
+            }
+
+            .start h1 {
+                font-size: 28px;
+            }
+
+            .start p {
+                font-size: 15px;
+            }
+
+            .Questions {
+                width: 96%;
+                margin-left: 2%;
+                margin-right: 2%;
+            }
+
+            details {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            summary {
+                font-size: 15px;
+            }
+
+            details p {
+                font-size: 13px;
+            }
+
+            .end h3 {
+                font-size: 23px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <nav class="navbar navbar-expand-lg">
+
+        <div class="container-fluid">
+
+            <!-- Logo -->
+
+            <a class="navbar-brand" href="#">
+
+                <img src="./Librarypics/library.png" alt="Library">
+
+                <span>ONLINE WEBSITE</span>
+
+            </a>
+
+
+            <!-- Mobile Button -->
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <div class="collapse navbar-collapse" id="navMenu">
+
+
+                <!-- Navigation -->
+
+                <ul class="navbar-nav mx-auto">
+
+                    <li>
+                        <a href="Home.html" class="nav-link">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="About.html" class="nav-link">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="Books.html" class="nav-link">
+                            Books
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="CategoriesPage.html" class="nav-link">
+                            Categories
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./LibraryRules.html" class="nav-link">
+                            Library Rules
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="Gallery.html" class="nav-link">
+                            Gallery
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="Help.html" class="nav-link">
+                            Help
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="Contact_Us.html" class="nav-link">
+                            Contact Us
+                        </a>
+                    </li>
+
+                </ul>
+
+
+                <!-- Login / Register -->
+
+                <div class="login-buttons">
+
+                    <a href="Home.html" class="btn-register">
+                        Log-Out
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+
+    <div class="start">
+
+        <h1>
+            Frequently asked
+            <span>questions</span>
+        </h1>
+
+        <p>
+            Do you need some help with something or do you have questions on some features ?
+        </p>
+
+    </div>
+
+
+    <div class="Questions">
+
+
+        <details>
+
+            <summary>
+                What are the library opening hours?
+            </summary>
+
+            <p>
+                The library is open from 9:00 AM to 6:00 PM,
+                Monday to Saturday. It is closed on Sundays and public holidays.
+            </p>
+
+        </details>
+
+
+        <details>
+
+            <summary>
+                How can I become a library member?
+            </summary>
+
+            <p>
+                You can become a member by filling out the membership form
+                and submitting a valid ID proof and required documents at the library.
+            </p>
+
+        </details>
+
+
+        <details>
+
+            <summary>
+                How many books can I borrow at a time?
+            </summary>
+
+            <p>
+                Members can borrow up to 3 books at a time for a period of 14 days.
+            </p>
+
+        </details>
+
+
+        <details>
+
+            <summary>
+                What happen if I return a book late?
+            </summary>
+
+            <p>
+                A late fee may be charged for each day the book is overdue,
+                according to the library's rules.
+            </p>
+
+        </details>
+
+
+        <details>
+
+            <summary>
+                Can I renew a borrowed book ?
+            </summary>
+
+            <p>
+                Yes, you can renew a borrowed book before its due date
+                if it has not been reserved by another member.
+            </p>
+
+        </details>
+
+
+    </div>
+
+
+</main>
+
+
+<footer class="end">
+
+
+    <h3>
+        Have any other questions ?
+    </h3>
+
+
+    <p>
+        Don't hesitate to send us an e-mail with your enquiry or statement at :
+    </p>
+
+
+    <div class="ds1">
+
+
+        <a class="btn">
+            contact@bookapp.com
+        </a>
+
+
+        <div class="ds">
+
+            <span>
+                copy
+            </span>
+
+            <img src="./Librarypics/archives.png"
+                 alt=""
+                 width="20px">
+
+        </div>
+
+
+    </div>
+
+
+</footer>
+
+
+</body>
+
+</html>

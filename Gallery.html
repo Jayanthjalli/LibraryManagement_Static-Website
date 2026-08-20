@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Library Gallery</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="NavBar.css">
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="Gallery.css">
+
+    <style>
+
+        /* ==================================================
+           GENERAL
+        ================================================== */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100%;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        body {
+            max-width: 100%;
+        }
+
+        img {
+            max-width: 100%;
+        }
+
+
+        /* ==================================================
+           GALLERY HEADER
+        ================================================== */
+
+        .gallery-header {
+            width: 100%;
+            max-width: 100%;
+            text-align: center;
+            overflow: hidden;
+        }
+
+
+        /* ==================================================
+           GALLERY
+        ================================================== */
+
+        .gallery {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .category {
+            width: 100%;
+            max-width: 100%;
+            margin-bottom: 35px;
+        }
+
+        .category h2 {
+            margin-bottom: 20px;
+        }
+
+
+        /* ==================================================
+           SMALLER BOOK CARDS
+        ================================================== */
+
+        .book-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .book-card {
+            width: 100%;
+            max-width: 280px;
+            min-width: 0;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        .book-card img {
+            width: 100%;
+            max-width: 100%;
+            height: 240px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .book-info {
+            padding: 12px;
+            max-width: 100%;
+            overflow-wrap: break-word;
+            word-break: break-word;
+        }
+
+        .book-info h3 {
+            font-size: 20px;
+            margin-bottom: 7px;
+        }
+
+        .book-info p {
+            font-size: 14px;
+            line-height: 1.4;
+            margin-bottom: 10px;
+        }
+
+        .view-btn {
+            font-size: 14px;
+            padding: 7px 12px;
+        }
+
+
+        /* ==================================================
+           FOOTER
+        ================================================== */
+
+        footer {
+            width: 100%;
+            max-width: 100%;
+            text-align: center;
+            overflow: hidden;
+        }
+
+
+        /* ==================================================
+           TABLET
+        ================================================== */
+
+        @media (max-width: 768px) {
+
+            html,
+            body {
+                width: 100%;
+                max-width: 100%;
+                overflow-x: hidden;
+            }
+
+            .gallery {
+                width: 100%;
+                max-width: 100%;
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+            .book-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+
+            .book-card {
+                max-width: 250px;
+            }
+
+            .book-card img {
+                height: 220px;
+            }
+
+            .book-info h3 {
+                font-size: 18px;
+            }
+
+            .book-info p {
+                font-size: 13px;
+            }
+
+        }
+
+
+        /* ==================================================
+           MOBILE
+        ================================================== */
+
+        @media (max-width: 480px) {
+
+            html,
+            body {
+                width: 100%;
+                max-width: 100%;
+                overflow-x: hidden !important;
+            }
+
+            .gallery-header {
+                width: 100%;
+                max-width: 100%;
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+            .gallery {
+                width: 100%;
+                max-width: 100%;
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+            .category {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .category h2 {
+                font-size: 24px;
+                text-align: center;
+            }
+
+            .book-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .book-card {
+                width: 85%;
+                max-width: 250px;
+                margin: auto;
+            }
+
+            .book-card img {
+                width: 100%;
+                height: 210px;
+            }
+
+            .book-info {
+                padding: 10px;
+            }
+
+            .book-info h3 {
+                font-size: 18px;
+            }
+
+            .book-info p {
+                font-size: 13px;
+                line-height: 1.3;
+            }
+
+            .view-btn {
+                font-size: 13px;
+                padding: 6px 10px;
+            }
+
+            footer {
+                width: 100%;
+                max-width: 100%;
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+        }
+
+
+        /* ==================================================
+           VERY SMALL MOBILE
+        ================================================== */
+
+        @media (max-width: 360px) {
+
+            .gallery {
+                padding-left: 10px;
+                padding-right: 10px;
+            }
+
+            .category h2 {
+                font-size: 21px;
+            }
+
+            .book-card {
+                width: 90%;
+                max-width: 230px;
+            }
+
+            .book-card img {
+                height: 190px;
+            }
+
+            .book-info h3 {
+                font-size: 17px;
+            }
+
+            .book-info p {
+                font-size: 12px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg">
+
+    <div class="container-fluid">
+
+
+        <a class="navbar-brand" href="#">
+
+            <img src="./Librarypics/library.png" alt="Library">
+
+            <span>ONLINE WEBSITE</span>
+
+        </a>
+
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navMenu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <div class="collapse navbar-collapse" id="navMenu">
+
+
+            <ul class="navbar-nav mx-auto">
+
+                <li>
+                    <a href="Home.html" class="nav-link">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="About.html" class="nav-link">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a href="Books.html" class="nav-link">
+                        Books
+                    </a>
+                </li>
+
+                <li>
+                    <a href="CategoriesPage.html" class="nav-link">
+                        Categories
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./LibraryRules.html" class="nav-link">
+                        Library Rules
+                    </a>
+                </li>
+
+                <li>
+                    <a href="Gallery.html" class="nav-link active">
+                        Gallery
+                    </a>
+                </li>
+
+                <li>
+                    <a href="Help.html" class="nav-link">
+                        Help
+                    </a>
+                </li>
+
+                <li>
+                    <a href="Contact_Us.html" class="nav-link">
+                        Contact Us
+                    </a>
+                </li>
+
+            </ul>
+
+
+            <div class="login-buttons">
+
+                <a href="Home.html" class="btn-register">
+                    Log-Out
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- ================= GALLERY HEADER ================= -->
+
+<header class="gallery-header">
+
+    <h1>📚 Library Gallery</h1>
+
+    <p>
+        Explore our collection of books and learning resources
+    </p>
+
+</header>
+
+
+<!-- ================= GALLERY ================= -->
+
+<section class="gallery container">
+
+
+    <!-- English -->
+
+    <div class="category">
+
+        <h2>📖 English Books</h2>
+
+        <div class="book-grid">
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/english1.jpg"
+                     alt="English Book">
+
+                <div class="book-info">
+
+                    <h3>English Grammar</h3>
+
+                    <p>
+                        Improve your grammar and communication skills.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/english2.jpg"
+                     alt="English Book">
+
+                <div class="book-info">
+
+                    <h3>Spoken English</h3>
+
+                    <p>
+                        Learn effective English speaking and vocabulary.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/1984.jpg"
+                     alt="English Book">
+
+                <div class="book-info">
+
+                    <h3>English Vocabulary</h3>
+
+                    <p>
+                        Build a strong vocabulary for exams and communication.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- Competitive Exams -->
+
+    <div class="category">
+
+        <h2>🎯 Competitive Exams</h2>
+
+        <div class="book-grid">
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/competitiv1.jpg"
+                     alt="Competitive Exam Book">
+
+                <div class="book-info">
+
+                    <h3>Competitive Exams</h3>
+
+                    <p>
+                        Preparation material for competitive examinations.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/competitiv2.jpg"
+                     alt="Competitive Exam Book">
+
+                <div class="book-info">
+
+                    <h3>Exam Practice</h3>
+
+                    <p>
+                        Practice questions and previous examination papers.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/competitiv3.jpg"
+                     alt="Competitive Exam Book">
+
+                <div class="book-info">
+
+                    <h3>Exam Guide</h3>
+
+                    <p>
+                        Useful study material for competitive exams.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- Analytical Skills -->
+
+    <div class="category">
+
+        <h2>🧠 Analytical Skills</h2>
+
+        <div class="book-grid">
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/analytica1.jpg"
+                     alt="Analytical Skills Book">
+
+                <div class="book-info">
+
+                    <h3>Logical Reasoning</h3>
+
+                    <p>
+                        Develop logical thinking and problem-solving skills.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/analytical2.jpg"
+                     alt="Reasoning Book">
+
+                <div class="book-info">
+
+                    <h3>Analytical Reasoning</h3>
+
+                    <p>
+                        Improve analytical ability through practice.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/analytical3.jpg"
+                     alt="Reasoning Book">
+
+                <div class="book-info">
+
+                    <h3>Problem Solving</h3>
+
+                    <p>
+                        Build strong reasoning and problem-solving abilities.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- GK -->
+
+    <div class="category">
+
+        <h2>🌍 General Knowledge</h2>
+
+        <div class="book-grid">
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/gk1.jpg"
+                     alt="GK Book">
+
+                <div class="book-info">
+
+                    <h3>General Knowledge</h3>
+
+                    <p>
+                        Learn important facts about India and the world.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/gk2.jpg"
+                     alt="GK Book">
+
+                <div class="book-info">
+
+                    <h3>Current Affairs</h3>
+
+                    <p>
+                        Stay updated with important current events.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/gk3.jpg"
+                     alt="GK Book">
+
+                <div class="book-info">
+
+                    <h3>Indian GK</h3>
+
+                    <p>
+                        Explore history, geography, culture and more.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- Mathematics -->
+
+    <div class="category">
+
+        <h2>🔢 Mathematics</h2>
+
+        <div class="book-grid">
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/maths2.jpg"
+                     alt="Mathematics Book">
+
+                <div class="book-info">
+
+                    <h3>Basic Mathematics</h3>
+
+                    <p>
+                        Learn fundamental mathematical concepts.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/maths1.jpg"
+                     alt="Mathematics Book">
+
+                <div class="book-info">
+
+                    <h3>Quantitative Aptitude</h3>
+
+                    <p>
+                        Practice mathematical questions for competitive exams.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/maths3.jpg"
+                     alt="Mathematics Book">
+
+                <div class="book-info">
+
+                    <h3>Advanced Mathematics</h3>
+
+                    <p>
+                        Study advanced concepts and problem-solving techniques.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- Programming -->
+
+    <div class="category">
+
+        <h2>💻 Computer Programming</h2>
+
+        <div class="book-grid">
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/programming1.jpg"
+                     alt="Programming Book">
+
+                <div class="book-info">
+
+                    <h3>HTML & CSS</h3>
+
+                    <p>
+                        Learn the fundamentals of web development.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/programming2.jpg"
+                     alt="Programming Book">
+
+                <div class="book-info">
+
+                    <h3>Java Programming</h3>
+
+                    <p>
+                        Learn programming concepts using Java.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="book-card">
+
+                <img src="./Librarypics/programming3.jpg"
+                     alt="Programming Book">
+
+                <div class="book-info">
+
+                    <h3>Python Programming</h3>
+
+                    <p>
+                        Learn Python from basics to practical programming.
+                    </p>
+
+                    <a href="#" class="view-btn">
+                        View Book
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+        © 2026 Online Library Website | All Rights Reserved
+    </p>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+</body>
+
+</html>

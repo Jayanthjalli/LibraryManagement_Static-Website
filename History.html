@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>History Books</title>
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<link rel="stylesheet" href="NavBar.css">
+
+
+<style>
+
+/* ================= RESPONSIVE FIX ================= */
+
+html,
+body{
+    width:100%;
+    max-width:100%;
+    overflow-x:hidden;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    background-color:#f8f9fa;
+}
+
+
+/* ================= BOOK CARDS ================= */
+
+.book-card{
+    transition:transform 0.3s;
+    max-width:100%;
+    overflow:hidden;
+}
+
+
+.book-card:hover{
+    transform:scale(1.02);
+}
+
+
+.book-img{
+    height:250px;
+    width:100%;
+    max-width:100%;
+    object-fit:cover;
+    display:block;
+}
+
+
+.buy-btn{
+    margin-right:8px;
+}
+
+
+/* ================= CONTAINER FIX ================= */
+
+.container{
+    width:100%;
+    max-width:1320px;
+}
+
+
+/* ================= ROW FIX ================= */
+
+.row{
+    width:100%;
+    max-width:100%;
+    margin-left:0;
+    margin-right:0;
+}
+
+
+/* ================= TEXT FIX ================= */
+
+h1,
+h5,
+h6,
+p{
+    max-width:100%;
+    overflow-wrap:break-word;
+}
+
+
+/* ================= BUTTON FIX ================= */
+
+.btn{
+    max-width:100%;
+}
+
+
+/* ================= MODAL FIX ================= */
+
+.modal{
+    overflow-x:hidden;
+}
+
+.modal-dialog{
+    max-width:95%;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.modal-content{
+    max-width:100%;
+    overflow:hidden;
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width:991px){
+
+    .container{
+        max-width:100%;
+        padding-left:15px;
+        padding-right:15px;
+    }
+
+    .book-img{
+        height:220px;
+    }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width:767px){
+
+    .container{
+        padding-left:12px;
+        padding-right:12px;
+    }
+
+    .book-card{
+        transform:none;
+    }
+
+    .book-card:hover{
+        transform:none;
+    }
+
+    .book-img{
+        height:200px;
+    }
+
+    .card-body{
+        padding:15px;
+    }
+
+    .card-body h5{
+        font-size:18px;
+    }
+
+    .card-body h6{
+        font-size:15px;
+    }
+
+    .card-body p{
+        font-size:14px;
+    }
+
+    .buy-btn{
+        margin-right:4px;
+    }
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width:575px){
+
+    .container{
+        padding-left:10px;
+        padding-right:10px;
+    }
+
+    .container.py-5{
+        padding-top:25px !important;
+        padding-bottom:25px !important;
+    }
+
+    h1{
+        font-size:26px;
+    }
+
+    .text-center.text-muted.mb-5{
+        font-size:14px;
+        margin-bottom:25px !important;
+    }
+
+    .book-img{
+        height:180px;
+    }
+
+    .card-body{
+        padding:12px;
+    }
+
+    .card-body h5{
+        font-size:17px;
+    }
+
+    .card-body h6{
+        font-size:14px;
+    }
+
+    .card-body p{
+        font-size:13px;
+        line-height:1.4;
+    }
+
+    .btn-sm{
+        font-size:12px;
+        padding:6px 9px;
+    }
+
+    .buy-btn{
+        margin-right:2px;
+    }
+
+}
+
+
+/* ================= VERY SMALL MOBILE ================= */
+
+@media (max-width:400px){
+
+    h1{
+        font-size:23px;
+    }
+
+    .book-img{
+        height:160px;
+    }
+
+    .card-body{
+        padding:10px;
+    }
+
+    .card-body h5{
+        font-size:16px;
+    }
+
+    .card-body p{
+        font-size:12px;
+    }
+
+    .btn-sm{
+        font-size:11px;
+        padding:5px 7px;
+    }
+
+}
+
+
+/* ================= NAVBAR MOBILE OVERFLOW FIX ================= */
+
+.navbar,
+.navbar .container-fluid,
+.navbar-collapse{
+    max-width:100%;
+}
+
+.navbar-brand{
+    max-width:100%;
+}
+
+.navbar-brand img{
+    max-width:100%;
+}
+
+@media (max-width:991px){
+
+    .navbar-collapse{
+        overflow-x:hidden;
+    }
+
+    .navbar-nav{
+        max-width:100%;
+    }
+
+    .login-buttons{
+        max-width:100%;
+        flex-wrap:wrap;
+    }
+
+}
+
+
+/* ================= MODAL MOBILE ================= */
+
+@media (max-width:575px){
+
+    .modal-dialog{
+        width:calc(100% - 20px);
+        max-width:calc(100% - 20px);
+        margin:10px auto;
+    }
+
+    .modal-title{
+        font-size:16px;
+        overflow-wrap:break-word;
+    }
+
+    .modal-body{
+        font-size:14px;
+    }
+
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+<header>
+
+<nav class="navbar navbar-expand-lg">
+
+<div class="container-fluid">
+
+<!-- Logo -->
+
+<a class="navbar-brand" href="#">
+
+<img src="./Librarypics/library.png" alt="Library">
+
+<span>ONLINE WEBSITE</span>
+
+</a>
+
+
+<!-- Mobile Button -->
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navMenu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+
+<div class="collapse navbar-collapse" id="navMenu">
+
+
+<!-- Navigation -->
+
+<ul class="navbar-nav mx-auto">
+
+<li>
+<a href="Home.html" class="nav-link">Home</a>
+</li>
+
+<li>
+<a href="About.html" class="nav-link">About</a>
+</li>
+
+<li>
+<a href="Books.html" class="nav-link">Books</a>
+</li>
+
+<li>
+<a href="./CategoriesPage.html" class="nav-link">Categories</a>
+</li>
+
+<li>
+<a href="./LibraryRules.html" class="nav-link">Library Rules</a>
+</li>
+
+<li>
+<a href="./Gallery.html" class="nav-link">Gallery</a>
+</li>
+
+<li>
+<a href="./Help.html" class="nav-link">Help</a>
+</li>
+
+<li>
+<a href="./Contact_Us.html" class="nav-link">Contact Us</a>
+</li>
+
+</ul>
+
+
+<!-- Login / Register -->
+
+<div class="login-buttons">
+
+<a href="CategoriesPage.html"
+class="btn-login">
+Back
+</a>
+
+<a href="Home.html"
+class="btn-register">
+Log-Out
+</a>
+
+</div>
+
+
+</div>
+
+</div>
+
+</nav>
+
+</header>
+
+
+<div class="container py-5">
+
+
+<h1 class="text-center text-danger mb-4">
+History Books
+</h1>
+
+
+<p class="text-center text-muted mb-5">
+Explore world history, civilizations, wars, and historical discoveries.
+</p>
+
+
+
+<div class="row">
+
+
+<!-- BOOK 1 -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+<img src="./Librarypics/Yuval Noah Harari.jpg"
+class="card-img-top book-img"
+alt="Sapiens">
+
+<div class="card-body">
+
+<h5>
+Sapiens: A Brief History of Humankind
+</h5>
+
+<h6 class="text-muted">
+Yuval Noah Harari
+</h6>
+
+<p>
+A journey through human evolution, civilizations, and societies.
+</p>
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#sapiens">
+
+View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm buy-btn">
+
+Buy Amazon
+
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+
+Buy Flipkart
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- BOOK 2 -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+<img src="./Librarypics/Andrew Marr.jpg"
+class="card-img-top book-img"
+alt="A History of the World">
+
+<div class="card-body">
+
+<h5>
+A History of the World
+</h5>
+
+<h6 class="text-muted">
+Andrew Marr
+</h6>
+
+<p>
+A detailed overview of major events that shaped human civilization.
+</p>
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#worldhistory">
+
+View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm">
+
+Buy Amazon
+
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+
+Buy Flipkart
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- BOOK 3 -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+<img src="./Librarypics/Peter Frankopan.jpg"
+class="card-img-top book-img"
+alt="The Silk Roads">
+
+<div class="card-body">
+
+<h5>
+The Silk Roads
+</h5>
+
+<h6 class="text-muted">
+Peter Frankopan
+</h6>
+
+<p>
+The history of trade routes connecting civilizations across the world.
+</p>
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#silk">
+
+View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm">
+
+Buy Amazon
+
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+
+Buy Flipkart
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- BOOK 4 -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+<img src="./Librarypics/Jared Diamond.jpg"
+class="card-img-top book-img"
+alt="Guns Germs and Steel">
+
+<div class="card-body">
+
+<h5>
+Guns, Germs, and Steel
+</h5>
+
+<h6 class="text-muted">
+Jared Diamond
+</h6>
+
+<p>
+Explains the development of civilizations and human societies.
+</p>
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#guns">
+
+View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm">
+
+Buy Amazon
+
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+
+Buy Flipkart
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- BOOK 5 -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+<img src="./Librarypics/Anne Frank.jpg"
+class="card-img-top book-img"
+alt="The Diary of a Young Girl">
+
+<div class="card-body">
+
+<h5>
+The Diary of a Young Girl
+</h5>
+
+<h6 class="text-muted">
+Anne Frank
+</h6>
+
+<p>
+A personal account of life during World War II.
+</p>
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#anne">
+
+View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm">
+
+Buy Amazon
+
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+
+Buy Flipkart
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- BOOK 6 -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+<img src="./Librarypics/Antony Beevor.jpg"
+class="card-img-top book-img"
+alt="The Second World War">
+
+<div class="card-body">
+
+<h5>
+The Second World War
+</h5>
+
+<h6 class="text-muted">
+Antony Beevor
+</h6>
+
+<p>
+A comprehensive study of the events of World War II.
+</p>
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#ww2">
+
+View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm">
+
+Buy Amazon
+
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+
+Buy Flipkart
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+
+<!-- ================= HISTORY BOOK MODALS ================= -->
+
+
+<!-- Sapiens Modal -->
+
+<div class="modal fade" id="sapiens">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+<div class="modal-header bg-danger text-white">
+
+<h5 class="modal-title">
+Sapiens: A Brief History of Humankind - Yuval Noah Harari
+</h5>
+
+<button class="btn-close"
+data-bs-dismiss="modal">
+</button>
+
+</div>
+
+
+<div class="modal-body">
+
+<h6>
+Author: Yuval Noah Harari
+</h6>
+
+<p>
+Sapiens explores the history of humans from the Stone Age to the
+modern era. It explains how humans developed societies, cultures,
+religions, and technologies that shaped civilization.
+</p>
+
+<strong>
+Content Preview:
+</strong>
+
+<p>
+An insightful journey through human evolution, revolutions,
+and the forces that transformed the world.
+</p>
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary"
+data-bs-dismiss="modal">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- World History Modal -->
+
+<div class="modal fade" id="worldhistory">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+<div class="modal-header bg-primary text-white">
+
+<h5 class="modal-title">
+A History of the World - Andrew Marr
+</h5>
+
+<button class="btn-close"
+data-bs-dismiss="modal">
+</button>
+
+</div>
+
+
+<div class="modal-body">
+
+<h6>
+Author: Andrew Marr
+</h6>
+
+<p>
+This book presents important events, civilizations, wars, and
+political changes that influenced the development of the modern world.
+</p>
+
+<strong>
+Content Preview:
+</strong>
+
+<p>
+A broad overview of humanity's journey through ancient civilizations,
+empire building, conflicts, and discoveries.
+</p>
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary"
+data-bs-dismiss="modal">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- Silk Roads Modal -->
+
+<div class="modal fade" id="silk">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+<div class="modal-header bg-success text-white">
+
+<h5 class="modal-title">
+The Silk Roads - Peter Frankopan
+</h5>
+
+<button class="btn-close"
+data-bs-dismiss="modal">
+</button>
+
+</div>
+
+
+<div class="modal-body">
+
+<h6>
+Author: Peter Frankopan
+</h6>
+
+<p>
+The Silk Roads tells the story of ancient trade routes that connected
+Asia, Europe, and Africa. It highlights how cultures, ideas, and
+economies developed through global connections.
+</p>
+
+<strong>
+Content Preview:
+</strong>
+
+<p>
+A fascinating look at how trade shaped civilizations and influenced
+world history.
+</p>
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary"
+data-bs-dismiss="modal">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- Guns Germs Steel Modal -->
+
+<div class="modal fade" id="guns">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+<div class="modal-header bg-warning">
+
+<h5 class="modal-title">
+Guns, Germs, and Steel - Jared Diamond
+</h5>
+
+<button class="btn-close"
+data-bs-dismiss="modal">
+</button>
+
+</div>
+
+
+<div class="modal-body">
+
+<h6>
+Author: Jared Diamond
+</h6>
+
+<p>
+The book explains why some civilizations developed faster than others
+by examining geography, agriculture, technology, and environmental
+factors.
+</p>
+
+<strong>
+Content Preview:
+</strong>
+
+<p>
+An exploration of human history, civilization growth, and the factors
+behind global differences.
+</p>
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary"
+data-bs-dismiss="modal">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- Anne Frank Modal -->
+
+<div class="modal fade" id="anne">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+<div class="modal-header bg-info text-white">
+
+<h5 class="modal-title">
+The Diary of a Young Girl - Anne Frank
+</h5>
+
+<button class="btn-close"
+data-bs-dismiss="modal">
+</button>
+
+</div>
+
+
+<div class="modal-body">
+
+<h6>
+Author: Anne Frank
+</h6>
+
+<p>
+Anne Frank's diary describes her experiences while hiding during the
+Nazi occupation of the Netherlands during World War II. It provides a
+personal view of courage, fear, and hope.
+</p>
+
+<strong>
+Content Preview:
+</strong>
+
+<p>
+A powerful historical document about life, humanity, and resilience
+during one of history's darkest periods.
+</p>
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary"
+data-bs-dismiss="modal">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- World War II Modal -->
+
+<div class="modal fade" id="ww2">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+<div class="modal-header bg-dark text-white">
+
+<h5 class="modal-title">
+The Second World War - Antony Beevor
+</h5>
+
+<button class="btn-close"
+data-bs-dismiss="modal">
+</button>
+
+</div>
+
+
+<div class="modal-body">
+
+<h6>
+Author: Antony Beevor
+</h6>
+
+<p>
+This book provides a detailed account of World War II, covering major
+battles, political decisions, military strategies, and human
+experiences.
+</p>
+
+<strong>
+Content Preview:
+</strong>
+
+<p>
+A comprehensive study of the world's largest conflict and its lasting
+impact on global history.
+</p>
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary"
+data-bs-dismiss="modal">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Literature Books</title>
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<link rel="stylesheet" href="NavBar.css">
+
+
+<style>
+
+html, body{
+    max-width:100%;
+    overflow-x:hidden;
+}
+
+*, *::before, *::after{
+    box-sizing:border-box;
+}
+
+body{
+    background-color:#f8f9fa;
+}
+
+img{
+    max-width:100%;
+}
+
+
+.book-card{
+    transition:transform 0.3s;
+}
+
+
+.book-card:hover{
+    transform:scale(1.03);
+}
+
+
+.book-img{
+    height:250px;
+    object-fit:cover;
+}
+
+
+.buy-btn{
+    margin-right:8px;
+}
+
+
+/* Prevent Bootstrap rows from creating horizontal overflow */
+.row{
+    margin-left:0;
+    margin-right:0;
+}
+
+
+/* Responsive fix for small screens */
+@media (max-width: 576px){
+
+    .container{
+        max-width:100%;
+        overflow-x:hidden;
+    }
+
+    .book-card{
+        width:100%;
+    }
+
+    .book-img{
+        width:100%;
+    }
+
+    .modal-dialog{
+        max-width:calc(100% - 20px);
+        margin-left:auto;
+        margin-right:auto;
+    }
+
+    .modal-content{
+        width:100%;
+    }
+
+    .buy-btn{
+        margin-right:5px;
+    }
+
+}
+
+</style>
+
+
+</head>
+
+
+<body>
+
+  <header>
+ <nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+
+    <!-- Logo -->
+    <a class="navbar-brand" href="#">
+      <img src="./Librarypics/library.png" alt="Library">
+      <span>ONLINE WEBSITE</span>
+    </a>
+
+    <!-- Mobile Button -->
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+
+      <!-- Navigation -->
+      <ul class="navbar-nav mx-auto">
+        <li><a href="Home.html" class="nav-link">Home</a></li>
+        <li><a href="About.html" class="nav-link">About</a></li>
+        <li><a href="Books.html" class="nav-link">Books</a></li>
+        <li><a href="./CategoriesPage.html" class="nav-link">Categories</a></li>
+        <li><a href="./LibraryRules.html" class="nav-link">Library Rules</a></li>
+
+        <li><a href="./Gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="./Help.html" class="nav-link">Help</a></li>
+        <li><a href="./Contact_Us.html" class="nav-link">Contact Us</a></li>
+      </ul>
+
+      <!-- Login / Register -->
+      <div class="login-buttons">
+        <a href="CategoriesPage.html" class="btn-login">Back</a>
+
+        <a href="Home.html" class="btn-register">Log-Out</a>
+      </div>
+
+    </div>
+  </div>
+</nav>
+  </header>
+
+
+<div class="container py-5">
+
+
+<h1 class="text-center text-success mb-4">
+Literature Books
+</h1>
+
+
+<p class="text-center text-muted mb-5">
+Explore famous literature classics with detailed descriptions.
+</p>
+
+
+
+<div class="row">
+
+
+
+<!-- BOOK 1 -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+
+<div class="card shadow-sm book-card h-100">
+
+
+<img src="./Librarypics/Jane Austen.jpeg"
+class="card-img-top book-img">
+
+
+<div class="card-body">
+
+
+<h5>
+Pride and Prejudice
+</h5>
+
+
+<h6 class="text-muted">
+Jane Austen
+</h6>
+
+
+<p>
+A classic romantic novel about love, society, and misunderstandings.
+</p>
+
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#pride">
+
+View Description
+
+</button>
+
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm buy-btn">
+Buy Amazon
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+Buy Flipkart
+</a>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- BOOK 2 -->
+
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+
+<div class="card shadow-sm book-card h-100">
+
+
+<img src="./Librarypics/Harper Lee.jpg"
+class="card-img-top book-img">
+
+
+<div class="card-body">
+
+
+<h5>
+To Kill a Mockingbird
+</h5>
+
+
+<h6 class="text-muted">
+Harper Lee
+</h6>
+
+
+<p>
+A powerful story about justice, equality, and human compassion.
+</p>
+
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#mockingbird">
+
+View Description
+
+</button>
+
+
+
+<div class="mt-3">
+
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm">
+Buy Amazon
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+Buy Flipkart
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- BOOK 3 -->
+
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+
+<div class="card shadow-sm book-card h-100">
+
+
+<img src="./Librarypics/F. Scott Fitzgerald.jpg"
+class="card-img-top book-img">
+
+
+<div class="card-body">
+
+
+<h5>
+The Great Gatsby
+</h5>
+
+
+<h6 class="text-muted">
+F. Scott Fitzgerald
+</h6>
+
+
+<p>
+A story of dreams, wealth, love, and the American experience.
+</p>
+
+
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#gatsby">
+
+View Description
+
+</button>
+
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm">
+Buy Amazon
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+Buy Flipkart
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- BOOK 4 -->
+
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+
+<div class="card shadow-sm book-card h-100">
+
+
+<img src="./Librarypics/Charlotte Brontë.jpg"
+class="card-img-top book-img">
+
+
+<div class="card-body">
+
+
+<h5>
+Jane Eyre
+</h5>
+
+
+<h6 class="text-muted">
+Charlotte Brontë
+</h6>
+
+
+<p>
+The journey of a young woman searching for love and independence.
+</p>
+
+
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#jane">
+
+View Description
+
+</button>
+
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm">
+Buy Amazon
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+Buy Flipkart
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- BOOK 5 -->
+
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+
+<div class="card shadow-sm book-card h-100">
+
+
+<img src="./Librarypics/Paulo Coelho.jpg"
+class="card-img-top book-img">
+
+
+<div class="card-body">
+
+
+<h5>
+The Alchemist
+</h5>
+
+
+<h6 class="text-muted">
+Paulo Coelho
+</h6>
+
+
+<p>
+A young shepherd follows his dream to discover a hidden treasure.
+</p>
+
+
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#alchemist">
+
+View Description
+
+</button>
+
+
+
+<div class="mt-3">
+
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm">
+Buy Amazon
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+Buy Flipkart
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- BOOK 6 -->
+
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+
+<div class="card shadow-sm book-card h-100">
+
+
+<img src="./Librarypics/1984.jpg"
+class="card-img-top book-img">
+
+
+<div class="card-body">
+
+
+<h5>
+1984
+</h5>
+
+
+<h6 class="text-muted">
+George Orwell
+</h6>
+
+
+<p>
+A dystopian novel about surveillance, freedom, and control.
+</p>
+
+
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#orwell">
+
+View Description
+
+</button>
+
+
+
+<div class="mt-3">
+
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm">
+Buy Amazon
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+Buy Flipkart
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+</div>
+
+</div>
+
+
+<!-- ================= LITERATURE BOOK MODALS ================= -->
+
+
+<!-- Pride and Prejudice Modal -->
+
+<div class="modal fade" id="pride">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+
+<div class="modal-header bg-success text-white">
+
+<h5 class="modal-title">
+Pride and Prejudice - Jane Austen
+</h5>
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+</div>
+
+
+<div class="modal-body">
+
+<h6>Author: Jane Austen</h6>
+
+<p>
+Pride and Prejudice follows Elizabeth Bennet, an intelligent young
+woman navigating love, family expectations, and social pressures
+in 19th-century England. Her relationship with the wealthy but
+reserved Mr. Darcy develops through misunderstandings and personal
+growth.
+</p>
+
+
+<strong>Content Preview:</strong>
+
+<p>
+A timeless romantic novel exploring love, pride, prejudice,
+marriage, and social class.
+</p>
+
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary" data-bs-dismiss="modal">
+Close
+</button>
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- To Kill a Mockingbird Modal -->
+
+
+<div class="modal fade" id="mockingbird">
+
+
+<div class="modal-dialog modal-lg">
+
+
+<div class="modal-content">
+
+
+<div class="modal-header bg-primary text-white">
+
+
+<h5 class="modal-title">
+To Kill a Mockingbird - Harper Lee
+</h5>
+
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+
+</div>
+
+
+
+<div class="modal-body">
+
+
+<h6>Author: Harper Lee</h6>
+
+
+<p>
+The novel is narrated by Scout Finch, a young girl growing up in
+Alabama. Through her father's defense of an innocent man, she learns
+about racism, justice, courage, and empathy.
+</p>
+
+
+<strong>Content Preview:</strong>
+
+
+<p>
+A powerful story about childhood, morality, equality,
+and standing up for what is right.
+</p>
+
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary" data-bs-dismiss="modal">
+Close
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- Great Gatsby Modal -->
+
+
+<div class="modal fade" id="gatsby">
+
+
+<div class="modal-dialog modal-lg">
+
+
+<div class="modal-content">
+
+
+<div class="modal-header bg-warning">
+
+
+<h5 class="modal-title">
+The Great Gatsby - F. Scott Fitzgerald
+</h5>
+
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+
+</div>
+
+
+
+<div class="modal-body">
+
+
+<h6>Author: F. Scott Fitzgerald</h6>
+
+
+<p>
+The story follows Jay Gatsby, a mysterious millionaire who throws
+lavish parties while secretly hoping to reunite with his lost love,
+Daisy Buchanan.
+</p>
+
+
+<strong>Content Preview:</strong>
+
+
+<p>
+A classic exploration of dreams, ambition, wealth,
+love, and the darker side of society.
+</p>
+
+
+</div>
+
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary" data-bs-dismiss="modal">
+Close
+</button>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- Jane Eyre Modal -->
+
+
+<div class="modal fade" id="jane">
+
+
+<div class="modal-dialog modal-lg">
+
+
+<div class="modal-content">
+
+
+<div class="modal-header bg-danger text-white">
+
+
+<h5 class="modal-title">
+Jane Eyre - Charlotte Brontë
+</h5>
+
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+
+</div>
+
+
+
+<div class="modal-body">
+
+
+<h6>Author: Charlotte Brontë</h6>
+
+
+<p>
+Jane Eyre tells the story of an orphaned girl who grows into a strong,
+independent woman. She faces hardship, discovers love, and fights
+for personal dignity.
+</p>
+
+
+<strong>Content Preview:</strong>
+
+
+<p>
+A classic novel about independence, passion, morality,
+and emotional strength.
+</p>
+
+
+</div>
+
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary" data-bs-dismiss="modal">
+Close
+</button>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- The Alchemist Modal -->
+
+
+<div class="modal fade" id="alchemist">
+
+
+<div class="modal-dialog modal-lg">
+
+
+<div class="modal-content">
+
+
+<div class="modal-header bg-info text-white">
+
+
+<h5 class="modal-title">
+The Alchemist - Paulo Coelho
+</h5>
+
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+
+</div>
+
+
+
+<div class="modal-body">
+
+
+<h6>Author: Paulo Coelho</h6>
+
+
+<p>
+The Alchemist follows Santiago, a young shepherd who travels across
+the desert searching for a treasure. During his journey, he learns
+important lessons about dreams and destiny.
+</p>
+
+
+<strong>Content Preview:</strong>
+
+
+<p>
+An inspiring philosophical story about following dreams,
+discovering purpose, and believing in oneself.
+</p>
+
+
+</div>
+
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary" data-bs-dismiss="modal">
+Close
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- 1984 Modal -->
+
+
+<div class="modal fade" id="orwell">
+
+
+<div class="modal-dialog modal-lg">
+
+
+<div class="modal-content">
+
+
+<div class="modal-header bg-dark text-white">
+
+
+<h5 class="modal-title">
+1984 - George Orwell
+</h5>
+
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+
+</div>
+
+
+
+<div class="modal-body">
+
+
+<h6>Author: George Orwell</h6>
+
+
+<p>
+1984 presents a dystopian society controlled by constant surveillance,
+propaganda, and government authority. Winston Smith struggles to
+maintain his individuality and freedom.
+</p>
+
+
+<strong>Content Preview:</strong>
+
+
+<p>
+A thought-provoking novel about freedom, truth, privacy,
+and the dangers of totalitarian control.
+</p>
+
+
+</div>
+
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary" data-bs-dismiss="modal">
+Close
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>

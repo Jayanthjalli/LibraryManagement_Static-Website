@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Competitive Exam Books</title>
+
+<link rel="stylesheet" href="NavBar.css">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<style>
+
+/* ================= RESPONSIVE FIX ================= */
+
+html,
+body{
+    width:100%;
+    max-width:100%;
+    overflow-x:hidden;
+}
+
+body{
+    background-color:#f8f9fa;
+    margin:0;
+    padding:0;
+}
+
+img{
+    max-width:100%;
+}
+
+/* ================= EXISTING CSS ================= */
+
+.book-card{
+    transition:transform 0.3s;
+}
+
+
+.book-card:hover{
+    transform:scale(1.03);
+}
+
+
+.book-img{
+    height:250px;
+    object-fit:cover;
+    width:100%;
+}
+
+
+.buy-btn{
+    margin-right:8px;
+}
+
+
+/* ================= MOBILE RESPONSIVE FIX ================= */
+
+@media (max-width:576px){
+
+    .container{
+        width:100%;
+        max-width:100%;
+    }
+
+    .book-card{
+        width:100%;
+    }
+
+    .book-img{
+        width:100%;
+        height:250px;
+    }
+
+    .modal-dialog{
+        margin:10px;
+        max-width:calc(100% - 20px);
+    }
+
+    .modal-content{
+        width:100%;
+    }
+
+}
+
+
+/* Prevent long text from creating horizontal overflow */
+
+h1,
+h5,
+h6,
+p{
+    overflow-wrap:break-word;
+    word-wrap:break-word;
+}
+
+
+/* Keep Bootstrap rows inside the screen */
+
+.row{
+    --bs-gutter-x:1.5rem;
+    max-width:100%;
+}
+
+</style>
+
+
+</head>
+
+
+<body>
+
+  <header>
+
+<nav class="navbar navbar-expand-lg">
+
+  <div class="container-fluid">
+
+    <!-- Logo -->
+
+    <a class="navbar-brand" href="#">
+
+      <img src="./Librarypics/library.png" alt="Library">
+
+      <span>ONLINE WEBSITE</span>
+
+    </a>
+
+
+    <!-- Mobile Button -->
+
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navMenu">
+
+      <span class="navbar-toggler-icon"></span>
+
+    </button>
+
+
+    <div class="collapse navbar-collapse" id="navMenu">
+
+      <!-- Navigation -->
+
+      <ul class="navbar-nav mx-auto">
+
+        <li>
+          <a href="Home.html" class="nav-link">Home</a>
+        </li>
+
+        <li>
+          <a href="About.html" class="nav-link">About</a>
+        </li>
+
+        <li>
+          <a href="Books.html" class="nav-link">Books</a>
+        </li>
+
+        <li>
+          <a href="./CategoriesPage.html" class="nav-link">Categories</a>
+        </li>
+
+        <li>
+          <a href="./LibraryRules.html" class="nav-link">Library Rules</a>
+        </li>
+
+        <li>
+          <a href="./Gallery.html" class="nav-link">Gallery</a>
+        </li>
+
+        <li>
+          <a href="./Help.html" class="nav-link">Help</a>
+        </li>
+
+        <li>
+          <a href="./Contact_Us.html" class="nav-link">Contact Us</a>
+        </li>
+
+      </ul>
+
+
+      <!-- Login / Register -->
+
+      <div class="login-buttons">
+
+        <a href="CategoriesPage.html" class="btn-login">
+          Back
+        </a>
+
+        <a href="Home.html" class="btn-register">
+          Log-Out
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</nav>
+
+  </header>
+
+
+<div class="container py-5">
+
+
+<h1 class="text-center text-success mb-4">
+Competitive Exam Books
+</h1>
+
+
+<p class="text-center text-muted mb-5">
+Prepare for UPSC, SSC, Banking, Railway, State PSC and other competitive exams.
+</p>
+
+
+
+<div class="row">
+
+
+
+<!-- BOOK 1 -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+<img src="./Librarypics/M. Laxmikanth.jpg"
+class="card-img-top book-img">
+
+<div class="card-body">
+
+<h5>
+Indian Polity
+</h5>
+
+<h6 class="text-muted">
+M. Laxmikanth
+</h6>
+
+<p>
+A complete guide for Indian Constitution and political system.
+</p>
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#polity">
+
+View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm buy-btn">
+
+Buy Amazon
+
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+
+Buy Flipkart
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- BOOK 2 -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+<img src="./Librarypics/Dr. Binay Karna.jpg"
+class="card-img-top book-img">
+
+<div class="card-body">
+
+<h5>
+Lucent General Knowledge
+</h5>
+
+<h6 class="text-muted">
+Dr. Binay Karna
+</h6>
+
+<p>
+Important facts and concepts for various competitive exams.
+</p>
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#lucent">
+
+View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm">
+
+Buy Amazon
+
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+
+Buy Flipkart
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- BOOK 3 -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+<img src="./Librarypics/maths1.jpg"
+class="card-img-top book-img">
+
+<div class="card-body">
+
+<h5>
+Quantitative Aptitude
+</h5>
+
+<h6 class="text-muted">
+R.S. Aggarwal
+</h6>
+
+<p>
+Practice mathematics problems for competitive examinations.
+</p>
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#aptitude">
+
+View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm">
+
+Buy Amazon
+
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+
+Buy Flipkart
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- BOOK 4 -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+<img src="./Librarypics/S.P. Bakshi.jpg"
+class="card-img-top book-img">
+
+<div class="card-body">
+
+<h5>
+Objective General English
+</h5>
+
+<h6 class="text-muted">
+S.P. Bakshi
+</h6>
+
+<p>
+English grammar and vocabulary preparation material.
+</p>
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#english">
+
+View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm">
+
+Buy Amazon
+
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+
+Buy Flipkart
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- BOOK 5 -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+<img src="./Librarypics/R.S. Aggarwal.jpg"
+class="card-img-top book-img">
+
+<div class="card-body">
+
+<h5>
+A Modern Approach to Verbal & Non-Verbal Reasoning
+</h5>
+
+<h6 class="text-muted">
+R.S. Aggarwal
+</h6>
+
+<p>
+Reasoning practice for SSC, Banking and government exams.
+</p>
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#reasoning">
+
+View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm">
+
+Buy Amazon
+
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+
+Buy Flipkart
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- BOOK 6 -->
+
+<div class="col-md-6 col-lg-4 mb-4">
+
+<div class="card shadow-sm book-card h-100">
+
+<img src="./Librarypics/Arihant Experts.jpg"
+class="card-img-top book-img">
+
+<div class="card-body">
+
+<h5>
+UPSC Civil Services Previous Year Papers
+</h5>
+
+<h6 class="text-muted">
+Arihant Experts
+</h6>
+
+<p>
+Previous year questions and solutions for UPSC preparation.
+</p>
+
+<button class="btn btn-info btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#upsc">
+
+View Description
+
+</button>
+
+
+<div class="mt-3">
+
+<a href="https://www.amazon.in"
+class="btn btn-warning btn-sm">
+
+Buy Amazon
+
+</a>
+
+
+<a href="https://www.flipkart.com"
+class="btn btn-primary btn-sm">
+
+Buy Flipkart
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+</div>
+
+</div>
+
+
+<!-- ================= COMPETITIVE EXAM BOOK MODALS ================= -->
+
+
+<!-- Indian Polity Modal -->
+
+<div class="modal fade" id="polity">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+<div class="modal-header bg-success text-white">
+
+<h5 class="modal-title">
+Indian Polity - M. Laxmikanth
+</h5>
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+</div>
+
+
+<div class="modal-body">
+
+<h6>Author: M. Laxmikanth</h6>
+
+
+<p>
+Indian Polity is one of the most popular books for UPSC and other
+government exams. It covers the Indian Constitution, fundamental
+rights, parliament, judiciary, elections, and governance system.
+</p>
+
+
+<strong>Content Preview:</strong>
+
+
+<p>
+A complete preparation guide for understanding Indian political
+structure and constitutional concepts.
+</p>
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary" data-bs-dismiss="modal">
+Close
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- Lucent GK Modal -->
+
+<div class="modal fade" id="lucent">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+<div class="modal-header bg-primary text-white">
+
+<h5 class="modal-title">
+Lucent General Knowledge
+</h5>
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+</div>
+
+
+<div class="modal-body">
+
+<h6>Author: Dr. Binay Karna</h6>
+
+
+<p>
+Lucent General Knowledge provides important information about
+history, geography, science, economics, and current affairs required
+for competitive examinations.
+</p>
+
+
+<strong>Content Preview:</strong>
+
+
+<p>
+A useful one-volume reference book for SSC, Banking, Railway,
+and other government exams.
+</p>
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary" data-bs-dismiss="modal">
+Close
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- Quantitative Aptitude Modal -->
+
+<div class="modal fade" id="aptitude">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+<div class="modal-header bg-warning">
+
+<h5 class="modal-title">
+Quantitative Aptitude - R.S. Aggarwal
+</h5>
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+</div>
+
+
+<div class="modal-body">
+
+<h6>Author: R.S. Aggarwal</h6>
+
+
+<p>
+This book helps students prepare mathematics topics like percentage,
+profit and loss, time and work, probability, algebra, and arithmetic
+for competitive exams.
+</p>
+
+
+<strong>Content Preview:</strong>
+
+
+<p>
+Contains solved examples, practice exercises, and shortcut methods
+for faster problem solving.
+</p>
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary" data-bs-dismiss="modal">
+Close
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- English Modal -->
+
+<div class="modal fade" id="english">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+<div class="modal-header bg-danger text-white">
+
+<h5 class="modal-title">
+Objective General English - S.P. Bakshi
+</h5>
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+</div>
+
+
+<div class="modal-body">
+
+<h6>Author: S.P. Bakshi</h6>
+
+
+<p>
+This book covers English grammar, vocabulary, sentence correction,
+comprehension, and practice questions for competitive exams.
+</p>
+
+
+<strong>Content Preview:</strong>
+
+
+<p>
+A complete English preparation resource for improving grammar and
+language skills.
+</p>
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary" data-bs-dismiss="modal">
+Close
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- Reasoning Modal -->
+
+<div class="modal fade" id="reasoning">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+<div class="modal-header bg-info text-white">
+
+<h5 class="modal-title">
+A Modern Approach to Verbal & Non-Verbal Reasoning
+</h5>
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+</div>
+
+
+<div class="modal-body">
+
+<h6>Author: R.S. Aggarwal</h6>
+
+
+<p>
+This book explains logical reasoning concepts including coding-decoding,
+series, puzzles, blood relations, directions, and analytical reasoning.
+</p>
+
+
+<strong>Content Preview:</strong>
+
+
+<p>
+A comprehensive practice book for improving reasoning ability in
+SSC, Banking, Railway, and other exams.
+</p>
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary" data-bs-dismiss="modal">
+Close
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- UPSC Previous Papers Modal -->
+
+<div class="modal fade" id="upsc">
+
+<div class="modal-dialog modal-lg">
+
+<div class="modal-content">
+
+<div class="modal-header bg-dark text-white">
+
+<h5 class="modal-title">
+UPSC Civil Services Previous Year Papers
+</h5>
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+</div>
+
+
+<div class="modal-body">
+
+<h6>Publisher: Arihant Experts</h6>
+
+
+<p>
+This book contains previous years' UPSC Civil Services questions with
+solutions and explanations to help aspirants understand exam patterns.
+</p>
+
+
+<strong>Content Preview:</strong>
+
+
+<p>
+Useful for analyzing question trends, improving preparation strategy,
+and practicing real examination-level questions.
+</p>
+
+</div>
+
+
+<div class="modal-footer">
+
+<button class="btn btn-secondary" data-bs-dismiss="modal">
+Close
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- Bootstrap JavaScript -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>
